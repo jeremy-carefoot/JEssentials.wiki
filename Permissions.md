@@ -86,3 +86,13 @@ _NOTE: Players must still have the "jessentials.sethome" permission node._
   
 **jessentials.tpdelay.bypass** - If tpDelay is enabled in the config.yml file, allows this user to bypass the teleport delay.  
   
+**jessentials.invsee** - Allows the usage of the command /invsee.  
+  
+**jessentials.item** - Allows the usage of the command /item.  
+  
+**jessentials.chat.color** - Allows the usage of color in chat using the '&' character as a color symbol.  
+  
+**jessentials.kick** - Allows the usage of the command /kick.  
+  
+**jessentials.kick.exempt** - Protects the player with the node from being kicked.  
+  
