@@ -112,3 +112,5 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.msg** - Allows access to the /msg command.  
   
 **jessentials.msg.color** - Allows the use of color and formatting codes in messages.  
+  
+**jessentials.reply** - Allows access to the command /reply.  
