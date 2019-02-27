@@ -96,3 +96,19 @@ _NOTE: Players must still have the "jessentials.sethome" permission node._
   
 **jessentials.kick.exempt** - Protects the player with the node from being kicked.  
   
+**jessentials.kit** - Allows access to the /kit command.  
+  
+**jessentials.kit.*** - Allows access to all kits in the /kit command.  
+  
+**jessentials.kit.<kit name>** - Add any kit name onto the end of the permission node to allow the player to access to that kit.  
+_NOTE: You need this node to access the kit, any kid cannot be accessed unless the player has this node._  
+  
+**jessentials.kit.add** - Grants ability to add new kits.  
+  
+**jessentials.kit.delete** - Grants ability to delete any kit.  
+  
+**jessentials.kit.firstjoin** - Allows the player to define whether or not a kit should be automatically given to the player on their first time joining the server.  
+  
+**jessentials.msg** - Allows access to the /msg command.  
+  
+**jessentials.msg.color** - Allows the use of color and formatting codes in messages.  
