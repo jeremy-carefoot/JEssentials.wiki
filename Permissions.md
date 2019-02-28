@@ -114,3 +114,15 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.msg.color** - Allows the use of color and formatting codes in messages.  
   
 **jessentials.reply** - Allows access to the command /reply.  
+  
+**jessentials.mute** - Allows access to the command /mute.  
+  
+**jessentials.mute.exempt** - The player that has the node is invulnerable to being muted.  
+  
+**jessentials.nick** - Allows access to the command /nick.  
+  
+**jessentials.nick.colors** - Allows color formatting in nicknames.  
+  
+**jessentials.nick.others** - Allows ability to change other players nicknames.  
+  
+**jessentials.realname** - Allows access to the command /realname.  
