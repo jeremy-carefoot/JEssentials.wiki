@@ -100,7 +100,7 @@ _NOTE: Players must still have the "jessentials.sethome" permission node._
   
 **jessentials.kit.*** - Allows access to all kits in the /kit command.  
   
-**jessentials.kit.<kit name>** - Add any kit name onto the end of the permission node to allow the player to access to that kit.  
+**jessentials.kit.(kit-name)** - Add any kit name onto the end of the permission node to allow the player to access to that kit.  
 _NOTE: You need this node to access the kit, any kit cannot be accessed unless the player has this node._  
   
 **jessentials.kit.add** - Grants ability to add new kits.  
