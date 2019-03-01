@@ -3,7 +3,7 @@
 _Use the shortcut **Ctrl+F** to search permissions or functions._   
   
   
-  
+ 
 **jessentials.heal** - Allows access to the command /heal.  
   
 **jessentials.heal.others** - Allows the use of /heal on other players.  
@@ -126,3 +126,33 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.nick.others** - Allows ability to change other players nicknames.  
   
 **jessentials.realname** - Allows access to the command /realname.  
+  
+**jessentials.repair** - Allows access to the command /repair.  
+  
+**jessentials.repair.all** - Allows access to repair your entire inventory with /repair all.  
+  
+**jessentials.getpos** - Allows access to the command /getpos.  
+  
+**jessentials.getpos.others** - Allows access to get the coordinates of other players with /getpos.  
+  
+**jessentials.setspawn** - Allows access to the command /setspawn.  
+  
+**jessentials.spawn** - Allows access to the command /spawn.  
+  
+**jessentials.spawn.others** - Allows access to teleport others to the spawn with /spawn.  
+  
+**jessentials.setwarp** - Allows access to the command /setwarp.  
+  
+**jessentials.setwarp.overwrite** - Allows access to overwrite other warps with the command /setwarp.  
+  
+**jessentials.delwarp** - Allows access to the command /delwarp.  
+  
+**jessentials.warp** - Allows access to the command /warp.  
+  
+**jessentials.warp.others** - Allows access to teleport other players to a warp with /warp.  
+  
+**jessentials.warp.*** - Allows access to all warps.  
+  
+**jessentials.warp.[warp]** - Allows access to a specific warp.  
+  
+**jessentials.warp.list** - Allows access to view a list of all warps.  
