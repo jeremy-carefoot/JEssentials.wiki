@@ -186,7 +186,18 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.kill.others** - Allows killing other players with /kill.  
   
 **jessentials.suicide** - Allows access to the command /suicide.  
-
+  
+**jessentials.time** - Allows access to the command /time (and shortcuts /day, /night).  
+  
+**jessentials.ptime** - Allows access to the command /ptime (and shortcuts /pday, /pnight).  
+  
+**jessentials.weather** - Allows access to the command /weather.  
+  
+**jessentials.vanish** - Allows access to the command /vanish.  
+  
+**jessentials.ignore** - Allows access to the command /ignore.  
+  
+**jessentials.ignore.bypass** - Allows access to bypass restrictions from when a player has you /ignor-ed.  
   
 
   
