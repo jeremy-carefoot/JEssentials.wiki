@@ -156,3 +156,39 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.warp.[warp]** - Allows access to a specific warp.  
   
 **jessentials.warp.list** - Allows access to view a list of all warps.  
+  
+**jessentials.setworldspawn** - Allows access to command /setworldspawn.  
+  
+**jessentials.skull** - Allows access to the command /skull.  
+  
+**jessentials.tpa** - Allows access to the command /tpa.  
+  
+**jessentials.tpaccept** - Allows access to the command /tpaccept.  
+  
+**jessentials.tpdeny** - Allows access to the command /tpdeny.  
+  
+**jessentials.tpahere** - Allows access to the command /tpahere.  
+  
+**jessentials.tptoggle** - Allows access to /tptoggle.  
+  
+**jessentials.tp** - Allows access to the command /tp.  
+  
+**jessentials.tp.others** - Allows teleporting other players to eachother with /tp.  
+  
+**jessentials.tpo** - Allows access to the command /tpo.  
+  
+**jessentials.tpo.others** - Allows teleporting other players to eachother with /tpo.  
+  
+**jessentials.tppos** - Allows access to the command /tppos.  
+  
+**jessentials.kill** - Allows access to the command /kill.  
+  
+**jessentials.kill.others** - Allows killing other players with /kill.  
+  
+**jessentials.suicide** - Allows access to the command /suicide.  
+
+  
+
+  
+  
+
