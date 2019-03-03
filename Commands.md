@@ -1,4 +1,4 @@
 # Commands
-### For better formatting etc., all commands can be found in the following [spreadsheet](https://docs.google.com/spreadsheets/d/1cTAnhLc3R989GM5_UdI-Km2LZJxyUvuY7EYd6N20wlk/edit?usp=sharing).
+### For better formatting etc., all commands can be found in the following [spreadsheet](http://bit.ly/2Te4is0).
 
-## [(Click Here)](https://docs.google.com/spreadsheets/d/1cTAnhLc3R989GM5_UdI-Km2LZJxyUvuY7EYd6N20wlk/edit?usp=sharing)
+## [(Click Here)](http://bit.ly/2Te4is0)
