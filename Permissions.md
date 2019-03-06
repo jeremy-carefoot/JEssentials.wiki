@@ -199,6 +199,24 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.ignore.bypass** - Allows access to bypass restrictions from when a player has you /ignor-ed.  
   
+**jessentials.ban** - Allows access to the command /ban.  
+  
+**jessentials.ban.exempt** - Prevents the player from being banned.  
+  
+**jessentials.banip** - Allows access to the command /banip.  
+  
+**jessentials.tempban** - Allows access to the command /tempban.  
+  
+**jessentials.unban** - Allows access to the command /unban.  
+  
+**jessentials.afk** - Allows access to the command /afk.  
+  
+**jessentials.afk.auto** - Allows marking the player as afk after not moving for a period of time.  
+  
+**jessentials.afk.others** - Allows using /afk on other players.  
+  
+**jessentials.afk.kickexempt** - Prevents being kicked when afk for a period of time, if enable-afkAutoKick is enabled in the config.  
+  
 
   
   
