@@ -217,6 +217,10 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.afk.kickexempt** - Prevents being kicked when afk for a period of time, if enable-afkAutoKick is enabled in the config.  
   
+**jessentials.list** - Allows access to command /list.  
+  
+**jessentials.list.hidden** - Shows vanished players in /list (otherwise doesn't).  
+  
 
   
   
