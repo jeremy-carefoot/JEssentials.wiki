@@ -1,0 +1,290 @@
+bq. 
+#-----------------------------------------#
+#                                         #
+#             Just Essentials             #
+#                                         #
+#-----------------------------------------#
+#                                         #
+#              Version 1.1.5              #
+#                                         #
+#-----------------------------------------#
+# 
+#-----------------------------------------#
+#                                         #
+#                Messages                 #
+#                                         #
+#-----------------------------------------#
+# For all messages, use '&' for all color codes.
+# VARIABLES:
+# %target% is only available in certain messages, and defines the name of the player the command is being cast upon.
+# %player% is either the name of the player, or the player being affected by the command.
+# %syntax% is only available in certain messages, and is the syntax of run command.
+# (e.g: in /heal, %player% would represent the person who ran the command. in /heal <user> the player variable represents the user being healed)
+#
+# -=- Error Messages -=-
+# Define message for when player does not have permission to run the command.
+noPermissionMessage: '&cYou do not have permission to do this %player%!'
+#
+# Define message for when console runs a command that only players can (e.g /heal).
+# The %player% variable cannot be used in this message.
+noPlayerMessage: '&cYou are not a player!'
+#
+# Define message for when a specified player in a command is not found.
+# The %target% variable can be used in this message.
+pNotFoundMessage: '&4Player %target% was not found!'
+#
+# Define message for when the player uses an incorrect command syntax.
+# %syntax% can be used in this message, and the %player% variable cannot.
+incorrectSyntaxMessage: '&cIncorrect command syntax! Use %syntax%'
+#
+#
+#
+# -=- Command Messages -=-
+# Define message for when player runs /heal on themselves or others.
+#
+healMessage: '&2You have been healed %player%.'
+#
+# Define message for when player runs /feed on themselves or others.
+#
+feedMessage: '&2You have been fed %player%.'
+#
+# Define message for when player runs /clear on themselves or others.
+#
+clearMessage: '&2Your inventory has been cleared %player%!'
+#
+# Define message for when player enabled/disables /fly for themselves or others.
+#
+flyEnableMessage: '&6Flight enabled for %player%!'
+flyDisableMessage: '&6Flight disabled for %player%!'
+#
+# Define message for when a player changes gamemode.
+# Creative:
+gmcMessage: '&2Gamemode set to creative for %player%'
+# Survival:
+gmsMessage: '&2Gamemode set to survival for %player%'
+# Adventure Mode:
+gmaMessage: '&2Gamemode set to adventure for %player%'
+# Spectator Mode:
+gmspMessage: '&2Gamemode set to spectator for %player%'
+# NOTE FOR PERMISSIONS: If you want a player only to have access to specific gamemodes, use the permissions for these commands.
+# the 'jessentials.gamemode' permission gives the permission to use '/gamemode' and to all gamemodes.
+#
+# Define the message for when player runs /workbench.
+#
+wbMessage: '&2Workbench opened.'
+#
+# Define message for when player enabled godmode.
+godEnableMessage: '&2God mode enabled for %player%!'
+# Define message for when player disables godmode.
+godDisableMessage: '&2God mode disabled for %player%!'
+#
+# Define message for when using /enchant.
+#
+enchantMessage: '&2Your item has been enchanted.'
+#
+# Define the prefix for the command /broadcast
+#
+broadcastPrefix: '&4[&aServer&4]'
+#
+# Define the message for when the chat is cleared.
+# Cannot use %player% variable in this message
+#
+chatClearMessage: '&2Chat has been cleared!'
+#
+# Define message for when a player reloads the config.
+#
+configReloadMessage: '&aConfig has been reloaded!'
+#
+# Define message for when a player opens their enderchest.
+#
+enderchestMessage: '&5Enderchest opened!'
+#
+# Define message for when a player gives themselves EXP.
+# %exp% variable can be used in this message.
+expMessage: '&2%player% has been given %exp% exp.'
+#
+# Define message for when a player sets their home!
+#
+setHomeMessage: '&2Home was set!'
+#
+# Define message for when a player deletes a home.
+#
+delHomeMessage: '&2Home deleted!'
+#
+# Define message for when a player uses /hat.
+#
+hatMessage: '&2Enjoy your radical new hat!'
+#
+# Define message for when a player uses /invsee.
+#
+invSeeMessage: '&6Players inventory opened.'
+#
+# Define message for when the player gives themselfs an item with /item.
+# The %item% variable can be used in this message.
+itemMessage: '&bYou have recieved %item%!'
+#
+# Define message for when a player uses /kit.
+# The %kit% variable can be used in this message.
+kitMessage: '&2You have receieved kit %kit%!'
+#
+# Define the /msg format for sending and receiving messages.
+# %player%, and %message% variables can be used in this message.
+# NOTE: If you are confused on the difference between these two messages, view them in game.
+# It will make it much clearer on what these two messages represent.
+#
+msgMessage-Sent: '&6[&cme &6-> &r%player%&6]&r %message%'
+msgMessage-Receive: '&6[&r%player% &6-> &cme&6]&r %message%'
+#
+# Define message for when a player is muted.
+#
+mutedMessage: '&6You have been muted!'
+unmutedMessage: '&6You have been unmuted!'
+#
+# Define message for when a player sets a new nickname with /nick.
+# %nick% variable can be used in this message.
+nickMessage: '&6Your new nick has been set to:&r %nick%'
+#
+# Define the message for when a player uses /repair.
+#
+repairMessage: '&6Your item has been repaired!'
+#
+# Define message for when the player sets a warp.
+# The %warp% variable can be used in this message.
+setWarpMessage: '&6%warp% has been set!'
+#
+# Define message for when a player deletes a warp.
+# The %warp% variable can be used in this message.
+delWarpMessage: '&6%warp% deleted!'
+#
+# Define message for when a player uses /skull
+# %skullPlayer% variable can be used in this message.
+skullMessage: '&6You have been given &c%skullPlayer%s &6skull!'
+#
+# Define message for when a tpa request is received.
+# %sender% variable can be used in this message.
+tpaMessage: 
+- '&6Tpa request received from &c%sender%'
+- '&6Use &c/tpaccept &6to accept the request.'
+- '&6use &c/tpdeny &6to deny the request.'
+# Define message for when a tpahere request is received
+# %sender% variable can be used in this message.
+tpaHereMessage: 
+- '&c%sender% &6would like you to teleport to their location.'
+- '&6Use &c/tpaccept &6to accept the request.'
+- '&6use &c/tpdeny &6to deny the request.'
+# Define message for when a player accepts a teleport request (sent to sender, not receiver).
+tpAcceptMessage: '&6Teleport request accepted.'
+# Define message for when a player denies a teleport request (sent to sender, not receiver).
+tpDenyMessage: '&6Teleport request denied.'
+#
+# Define broadcast for when a player is banned, and if the ban broadcast setting is enabled.
+# The variable %reason%, and %banner% can also be used in this message.
+banBroadcastMessage: '&6Player &c%player% &6has been banned from the server for &r%reason%&6!'
+#
+# Define broadcast for when a player is ip-banned, if the ip ban broadcast setting is enabled.
+# The variable %banner% can also be used in this message, however, not the variable %reason%.
+banIPBroadcastMessage: '&6Player &c%player% &6has been ip-banned from the server!'
+# Define message for when a player is killed.
+#
+killMessage: '&c%player% &6was killed.'
+#
+# Define message that will be broadcasted when a player 'commits suicide'.
+#
+suicideBroadcast: '&6Player &c%player% &r&6commited suicide.'
+#
+# Define message a player receives if they are being ignored.
+#
+playerIgnored: '&c%player% &6is currently ignoring you!'
+#
+# Define message broadcasted if a player goes afk, and if enable-afkBroadcast is set to true.
+# %player% gets the set nick of the player, so resetting color code after the variable is ideal (using &r).
+#
+afkBroadcastAFK: '&5  *  Player &c%player% &r&5is AFK'
+afkBroadcastNotAFK: '&5  *  Player &c%player% &r&5is no longer AFK'
+#
+# Define message for when someone runs /sudo. (This is a message sent to the sender, not the target)
+#
+sudoMessage: '&6Successfully sudoed &c%target%&6!'
+#
+#
+# -=- Other Messages -=-
+#
+# Define join and leave messages for the server.
+#
+joinMessage: '&e%player% has joined the game.'
+leaveMessage: '&e%player% has left the game.'
+#
+# Define message for when a player joins for the first time
+#
+firstJoinMessage: '&dWelcome %player% to the server for the first time!'
+#
+# Define message for when a player is teleported
+# %delay% variable can be used in this message, and is the tpDelay in seconds. (in settings).
+tpMessage: '&6Teleporting in &c%delay% &6seconds'
+#
+# Define MOTD (message sent to player when they join.)
+motd: '&6Welcome to our server %player%!'
+#
+# Change the server chat format here
+# NOTE: If using GroupManager or PEX groups, JEssentials does not currently support showing group prefixes in chat.
+# This feature is still in development. Sorry for all inconvieniences.
+#
+chat-format: '&f<%player%> %message%'
+#
+#
+#
+#-----------------------------------------#
+#                                         #
+#                Settings                 #
+#                                         #
+#-----------------------------------------#
+#
+# Choose whether or not you want the startup message to be displayed in game-chat.
+# (Personally, I'd recommend disabling this. I only have it to remind you to report all bugs to the github!)
+#
+enable-startupMessage: true
+#
+# Enable/disable MOTD.
+enable-motd: true
+#
+# Define how many homes players are allowed to set if they have the permission jessentials.sethome.multiple
+# NOTE: Do not use decimal numbers. This will return an error to console.
+homeNumber: 3
+#
+# Choose whether to enable broadcasting when a player is banned.
+#
+enable-broadcastBan: true
+#
+# Choose to enable or disable broadcasting when a player is afk.
+#
+enable-broadcastAfk: true
+#
+# Choose to enable or disable automatically kicking a player when afk.
+#
+enable-afkAutoKick: false
+# If the above is true, how long (in minutes) of the player being stationary until they are kicked?
+# NOTE: Do not use decimal numbers. This will return an error to console.
+afkKickTime: 15
+# Choose to enable or disable broadcasting ip-bans.
+#
+enable-broadcastIpBan: true
+#
+# Choose to enable or disable tp-safety, which will make it so a player, after teleporting, cannot take damage for X amount of seconds.
+#
+enable-tpSafety: true
+#
+# How long the player should be protected after teleporting. (in seconds) if tpSafety is enabled.
+# NOTE: Do not use decimal numbers. This will return an error to console.
+tpSafetyLength: 3
+#
+# Choose to enable or disable a delay when teleporting to protect players.
+#
+enable-tpDelay: true
+#
+# How long the delay will be when teleporting (in seconds).
+#
+tpDelay: 3
+#
+# Define how long a tpa request will take to time out (in seconds).
+# NOTE: Do not use decimal numbers. This will return an error to console.
+tpaRequestTimedOut: 60
