@@ -221,6 +221,10 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.list.hidden** - Shows vanished players in /list (otherwise doesn't).  
   
+**jessentials.sudo** - Allows access to command /sudo.  
+  
+**jessentials.sudo.exempt** - Exempts the player from having /sudo used on them.  
+  
 
   
   
