@@ -1,2 +1,2 @@
-Jeremy's Essentials.
+Just Essentials.
 developed by bluecreeper111.
