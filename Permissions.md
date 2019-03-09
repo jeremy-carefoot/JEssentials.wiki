@@ -4,6 +4,8 @@ _Use the shortcut **Ctrl+F** to search permissions or functions._
   
   
  
+**jessentials.*** - Gives all permission nodes to the player.  
+  
 **jessentials.heal** - Allows access to the command /heal.  
   
 **jessentials.heal.others** - Allows the use of /heal on other players.  
@@ -224,6 +226,18 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.sudo** - Allows access to command /sudo.  
   
 **jessentials.sudo.exempt** - Exempts the player from having /sudo used on them.  
+  
+**jessentials.sign.heal** - Allows access to making [Heal] signs.  
+  
+**jessentials.sign.disposal** - Allows access to making [Disposal] signs.  
+  
+**jessentials.sign.free** - Allows access to making [Free] signs.  
+  
+**jessentials.sign.warp** - Allows access to making [Warp] signs.  
+  
+**jessentials.sign.kit** - Allows access to making [Kit] signs.  
+  
+
   
 
   
