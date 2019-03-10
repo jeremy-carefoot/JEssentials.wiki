@@ -237,6 +237,32 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.sign.kit** - Allows access to making [Kit] signs.  
   
+**jessentials.balance** - Allows access to command /balance.  
+  
+**jessentials.balance.others** - Allows access checking other players balances.  
+  
+**jessentials.pay** - Allows access to command /pay.  
+  
+**jessentials.pay.multiple** - Allows access to paying multiple users at once.  
+  
+**jessentials.baltop** - Allows access to command /baltop.  
+  
+**jessentials.economy** - Allows access to command /economy.  
+  
+**jessentials.mail** - Allows access to command /mail.  
+  
+**jessentials.mail.sendall** - Allows access to sending mail to all players.  
+  
+**jessentials.send** - Allows access to sending mail.  
+  
+**jessentials.socialspy** - Allows access to command /socialspy.  
+  
+**jessentials.socialspy.others** - Allows access to enabling/disabling socialspy for other players.  
+  
+**jessentials.me** - Allows access to command /me.  
+  
+
+  
 
   
 
