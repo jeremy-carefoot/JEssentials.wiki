@@ -111,6 +111,12 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.kit.firstjoin** - Allows the player to define whether or not a kit should be automatically given to the player on their first time joining the server.  
   
+**jessentials.kit.setdelay** - Allows setting the cooldown/delay of a kit.  
+  
+**jessentials.kit.delay.bypass.<kit>** - Allows bypassing the cooldown of the specified kit.  
+  
+**jessentials.kit.delay.bypass.*** - Allows bypassing all kit cooldowns.  
+  
 **jessentials.msg** - Allows access to the /msg command.  
   
 **jessentials.msg.color** - Allows the use of color and formatting codes in messages.  
@@ -260,6 +266,18 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.socialspy.others** - Allows access to enabling/disabling socialspy for other players.  
   
 **jessentials.me** - Allows access to command /me.  
+  
+**jessentials.cooldown.bypass.<command>** - Allows bypassing command cooldowns.  
+  
+**jessentials.cooldown.bypass.*** - Allows bypassing all command cooldowns.  
+  
+**jessentials.speed** - Allows access to command /speed.  
+  
+**jessentials.speed.walk** - Allows setting walking speed with /speed.  
+  
+**jessentials.speed.fly** - Allows setting flying speed with /speed.  
+  
+**jessentials.speed.others** - Allows setting other players speed.  
   
 
   
