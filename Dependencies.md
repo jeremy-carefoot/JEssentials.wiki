@@ -5,6 +5,11 @@
   
   
   
-![](https://media.forgecdn.net/avatars/72/593/636163410991638825.png)  
+![](https://www.spigotmc.org/data/resource_icons/34/34315.jpg?1483592228)  
 ### **Needed for:** Chat formatting, permissions  
 ### **Link:** [(Click Here)](https://dev.bukkit.org/projects/vault)  
+  
+  
+![](https://www.spigotmc.org/data/resource_icons/6/6245.jpg?1520055334)  
+### **Needed for:** Chat formatting, configurable messages. (NOTE: OPTIONAL)  
+### [(Click Here)](https://www.spigotmc.org/resources/placeholderapi.6245/)
