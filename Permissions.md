@@ -167,8 +167,6 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.setworldspawn** - Allows access to command /setworldspawn.  
   
-**jessentials.skull** - Allows access to the command /skull.  
-  
 **jessentials.tpa** - Allows access to the command /tpa.  
   
 **jessentials.tpaccept** - Allows access to the command /tpaccept.  
