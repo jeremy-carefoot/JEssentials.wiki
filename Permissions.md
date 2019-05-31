@@ -277,6 +277,8 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.speed.others** - Allows setting other players speed.  
   
+**jessentials.seen** - Allows access to command /seen.  
+  
 
   
 
