@@ -241,6 +241,10 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.sign.kit** - Allows access to making [Kit] signs.  
   
+**jessentials.sign.buy** - Allows access to making [Buy] signs.  
+  
+**jessentials.sign.sell** - Allows access to making [Sell] signs.  
+  
 **jessentials.balance** - Allows access to command /balance.  
   
 **jessentials.balance.others** - Allows access checking other players balances.  
