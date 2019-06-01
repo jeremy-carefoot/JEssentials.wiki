@@ -49,7 +49,7 @@ Creation Permission: jessentials.sign.buy
   
 **Sell Sign:**  
 Sign Tag: [sell]  
-Extra Arguments: _Line 2:_ Amount of item, _Line 3:_ Item type (Bukkit Material ID), _Line 4:_ Money to sell for  
+Extra Arguments: _Line 2:_ Amount of item, _Line 3:_ Item type (Bukkit Material ID), _Line 4:_ Price  
 Function: Allows player to sell specified item.  
 Creation Permission: jessentials.sign.sell  
 
