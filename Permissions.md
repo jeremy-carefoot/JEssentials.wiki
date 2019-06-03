@@ -161,7 +161,7 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.warp.*** - Allows access to all warps.  
   
-**jessentials.warp.[warp]** - Allows access to a specific warp.  
+**jessentials.warp.nameofwarp** - Allows access to a specific warp.  
   
 **jessentials.warp.list** - Allows access to view a list of all warps.  
   
