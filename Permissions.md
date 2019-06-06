@@ -261,7 +261,7 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
   
 **jessentials.mail.sendall** - Allows access to sending mail to all players.  
   
-**jessentials.send** - Allows access to sending mail.  
+**jessentials.mail.send** - Allows access to sending mail.  
   
 **jessentials.socialspy** - Allows access to command /socialspy.  
   
