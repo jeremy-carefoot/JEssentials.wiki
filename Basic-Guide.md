@@ -1,6 +1,8 @@
 # JEssentials Basic Guide
-The guide here will teach you how to create kits, commands, and more. If you have never used JEssentials before, you have stumbled across the right place.
+The guide here will teach you how to create kits, commands, and more. If you have never used JEssentials before, you have stumbled across the right place.  
+  
 
+*** 
 ## How to Create Kits
 Creating kits, and managing them, is made especially easy in JEssentials. Follow the steps below.
 
@@ -10,5 +12,22 @@ Unlike the classic Essentials plugin, kits are not created in the configuration 
   
 **2. Run the command /kitadd**  
 In this guide, I will be creating a kit called "warrior", which gives the player diamond gear. After you have created your inventory with the items you want, simply run the command /kitadd <kit name>. Replace the <kit name> with the name you want your kit to be called. Remember, it cannot contain spaces!  
-![](https://i.gyazo.com/8c86108a61ebfc3309beed65798a2f68.png)
+![](https://i.gyazo.com/8c86108a61ebfc3309beed65798a2f68.png)  
+  
+**3. Configure the kit options**  
+To add configure your kit further, you can use the /kitoptions command. The two configuration options available are to set it so a kit is given to the player upon their first time joining the server, or to set a delay for a kit so players can only access it every so often.  
+
+To make it so a player gets the kit upon their first join, run the command below (Replacing "Warrior" with your kit name):  
+![](https://i.gyazo.com/6ac3d6377c59fa0c369aebb9d2eaa303.png)  
+  
+To make it so the kit has a delay, run the command below. Replace the number with the amount of time you want the delay to be (in seconds). Remember, as specified in the last direction, make sure you replace "Warrior" with your kit name.  
+![](https://i.gyazo.com/16c165abae71cfae7f4d2d284d925573.png)  
+  
+**You are now complete!**  
+You have now added a kit to the game! You can view all of your kits with the /kits command. Happy crafting!  
+
+***
+
+
+
 
