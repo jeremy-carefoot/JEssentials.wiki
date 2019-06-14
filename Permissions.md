@@ -105,13 +105,15 @@ _NOTE: Players must still have the "jessentials.sethome" permission node._
 **jessentials.kit.(kit-name)** - Add any kit name onto the end of the permission node to allow the player to access to that kit.  
 _NOTE: You need this node to access the kit, any kit cannot be accessed unless the player has this node._  
   
-**jessentials.kit.add** - Grants ability to add new kits.  
+**jessentials.kit.add** - Grants ability to add new kits (/kitadd).  
   
-**jessentials.kit.delete** - Grants ability to delete any kit.  
+**jessentials.kit.delete** - Grants ability to delete any kit (/kitdelete).  
   
-**jessentials.kit.firstjoin** - Allows the player to define whether or not a kit should be automatically given to the player on their first time joining the server.  
+**jessentials.kit.firstjoin** - Allows the player to define whether or not a kit should be automatically given to the player on their first time joining the server. (/kitoptions)  
   
-**jessentials.kit.setdelay** - Allows setting the cooldown/delay of a kit.  
+**jessentials.kit.setdelay** - Allows setting the cooldown/delay of a kit (/kitoptions).  
+  
+**jessentials.kit.give** - Allows giving a kit to another player (/kitgive).  
   
 **jessentials.kit.delay.bypass.<kit>** - Allows bypassing the cooldown of the specified kit.  
   
@@ -282,6 +284,14 @@ _NOTE: You need this node to access the kit, any kit cannot be accessed unless t
 **jessentials.speed.others** - Allows setting other players speed.  
   
 **jessentials.seen** - Allows access to command /seen.  
+  
+**jessentials.more** - Allows access to command /more.  
+  
+**jessentials.createcommand** - Allows access to the command creation wizard (/createcommand).  
+  
+**jessentials.deletecommand** - Allows access to deleting custom commands (/deletecommand).  
+  
+**jessentials.listcommands** - Allows access to listing all custom commands (/listcommands).  
   
 
   
