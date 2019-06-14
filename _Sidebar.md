@@ -1,8 +1,8 @@
-**Plugin Information**
-* [Commands](https://github.com/bluecreeper111/JEssentials/wiki/Commands)
-* [Permissions](https://github.com/bluecreeper111/JEssentials/wiki/Permissions)
-* [Dependencies](https://github.com/bluecreeper111/JEssentials/wiki/Dependencies)
+## Plugin Information
+* **[Commands](https://github.com/bluecreeper111/JEssentials/wiki/Commands)**
+* **[Permissions](https://github.com/bluecreeper111/JEssentials/wiki/Permissions)**
+* **[Dependencies](https://github.com/bluecreeper111/JEssentials/wiki/Dependencies)**
 
-**Guides**
-* [Signs](https://github.com/bluecreeper111/JEssentials/wiki/Signs)
-* [Basic Guide](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide)
+## Guides
+* **[Signs](https://github.com/bluecreeper111/JEssentials/wiki/Signs)**
+* **[Basic Guide](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide)**
