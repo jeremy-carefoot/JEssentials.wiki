@@ -6,4 +6,5 @@
 ## Guides
 * **[Signs](https://github.com/bluecreeper111/JEssentials/wiki/Signs)**
 * **[Basic Guide](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide)**
+    * [Installation/Quick Start](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide#installationquick-start-guide)
     * [How To Create/Manage Kits](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide#how-to-create-kits)
