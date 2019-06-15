@@ -7,3 +7,4 @@ All plugin information such as permissions, and commands can be found here.
 [Commands](https://github.com/bluecreeper111/JEssentials/wiki/Commands)  
 [Signs](https://github.com/bluecreeper111/JEssentials/wiki/Signs)  
 [Dependencies](https://github.com/bluecreeper111/JEssentials/wiki/Dependencies)  
+[Basic Guide](https://github.com/bluecreeper111/JEssentials/wiki/Basic-Guide)  
